@@ -5,6 +5,6 @@
 
 
 
-def static "sample.Common.startAppliucation"() {
-    (new sample.Common()).startAppliucation()
+def static "sample.Common.startApplication"() {
+    (new sample.Common()).startApplication()
 }

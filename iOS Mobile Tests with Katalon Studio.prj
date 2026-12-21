@@ -3,10 +3,12 @@
    <description></description>
    <name>iOS Mobile Tests with Katalon Studio</name>
    <tag></tag>
-   <UUID>b0181789-9ac8-47c5-9491-20c3e74dd413</UUID>
+   <UUID>4682acea-b129-4486-aa7d-8e5d6d9a490e</UUID>
+   <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
+   <modifiedEdition>ENTERPRISE</modifiedEdition>
+   <modifiedVersion>11.8.0</modifiedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
-   <projectFileLocation>/Users/loantran/Documents/ios-mobile-tests/iOS Mobile Tests with Katalon Studio.prj</projectFileLocation>
    <sourceContent>
       <sourceFolderList>
          <sourceFolderConfiguration>
@@ -25,5 +27,6 @@
          </systemFolderConfiguration>
       </systemFolderList>
    </sourceContent>
-   <type>GENERIC</type>
+   <timeStampInProperties>true</timeStampInProperties>
+   <type>MOBILE</type>
 </Project>

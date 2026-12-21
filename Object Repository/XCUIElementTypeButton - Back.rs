@@ -3,8 +3,9 @@
    <description></description>
    <name>XCUIElementTypeButton - Back</name>
    <tag></tag>
-   <elementGuidId>00000000-0000-0000-0000-000000000000</elementGuidId>
+   <elementGuidId>39f9a214-e628-40f0-ab28-ab2bb25cda19</elementGuidId>
    <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
    <useRalativeImagePath>false</useRalativeImagePath>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -12,6 +13,7 @@
       <name>type</name>
       <type>Main</type>
       <value>XCUIElementTypeButton</value>
+      <webElementGuid>63869769-dbb1-49f7-84a3-d443278c7eaf</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -19,6 +21,7 @@
       <name>enabled</name>
       <type>Main</type>
       <value>true</value>
+      <webElementGuid>bff38027-2609-4a51-a0ea-d031f200d787</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -26,6 +29,7 @@
       <name>height</name>
       <type>Main</type>
       <value>88.0</value>
+      <webElementGuid>bac226bd-6c1f-4e11-9d3b-3b462245ad20</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -33,6 +37,7 @@
       <name>label</name>
       <type>Main</type>
       <value>Back</value>
+      <webElementGuid>3f95c62a-811e-48cb-9360-113b0b09251b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -40,6 +45,7 @@
       <name>name</name>
       <type>Main</type>
       <value>Back</value>
+      <webElementGuid>8fe0334e-5f56-4743-9b93-42b80cfb2a03</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -47,6 +53,7 @@
       <name>visible</name>
       <type>Main</type>
       <value>true</value>
+      <webElementGuid>e73daa65-e7dd-4a01-8133-7581a7ab4ca3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -54,6 +61,7 @@
       <name>width</name>
       <type>Main</type>
       <value>138.0</value>
+      <webElementGuid>05a55704-ab86-4e34-99fd-bcf3984ac9ba</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,6 +69,7 @@
       <name>x</name>
       <type>Main</type>
       <value>0.0</value>
+      <webElementGuid>2e900844-73a2-40a0-ab32-6925ff965200</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -68,6 +77,7 @@
       <name>y</name>
       <type>Main</type>
       <value>40.0</value>
+      <webElementGuid>e448d3df-9f9b-4440-afed-3588b936bd32</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -75,6 +85,43 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//XCUIElementTypeApplication/XCUIElementTypeWindow[1]/XCUIElementTypeOther[1]/XCUIElementTypeNavigationBar[1]/XCUIElementTypeButton[1]</value>
+      <webElementGuid>7ca75bf0-7864-4f06-8318-1773ffcf1d4d</webElementGuid>
    </webElementProperties>
+   <context>NATIVE</context>
+   <locatorCollection>
+      <entry>
+         <key>ATTRIBUTES</key>
+         <value>//*[@type = 'XCUIElementTypeButton' and @label = 'Back' and @name = 'Back']</value>
+      </entry>
+      <entry>
+         <key>NAME</key>
+         <value>Back</value>
+      </entry>
+      <entry>
+         <key>CLASS_NAME</key>
+         <value>XCUIElementTypeButton</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//XCUIElementTypeApplication/XCUIElementTypeWindow[1]/XCUIElementTypeOther[1]/XCUIElementTypeNavigationBar[1]/XCUIElementTypeButton[1]</value>
+      </entry>
+      <entry>
+         <key>IOS_PREDICATE_STRING</key>
+         <value>type == 'XCUIElementTypeButton' AND label == 'Back' AND name == 'Back'</value>
+      </entry>
+      <entry>
+         <key>IOS_CLASS_CHAIN</key>
+         <value>**/XCUIElementTypeButton[`label == 'Back' AND name == 'Back'`]</value>
+      </entry>
+      <entry>
+         <key>ID</key>
+         <value>Back</value>
+      </entry>
+      <entry>
+         <key>ACCESSIBILITY</key>
+         <value>Back</value>
+      </entry>
+   </locatorCollection>
+   <locatorStrategy>ATTRIBUTES</locatorStrategy>
    <platform>IOS</platform>
 </MobileElementEntity>

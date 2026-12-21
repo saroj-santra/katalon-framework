@@ -1,0 +1,80 @@
+package com.company.steps
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+
+import com.kms.katalon.core.annotation.Keyword
+import com.kms.katalon.core.checkpoint.Checkpoint
+import com.kms.katalon.core.checkpoint.CheckpointFactory
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling
+import com.kms.katalon.core.testcase.TestCase
+import com.kms.katalon.core.testcase.TestCaseFactory
+import com.kms.katalon.core.testdata.TestData
+import com.kms.katalon.core.testdata.TestDataFactory
+import com.kms.katalon.core.testobject.ObjectRepository
+import com.kms.katalon.core.testobject.TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import contracts.LoginPage
+import internal.GlobalVariable
+
+import org.openqa.selenium.WebElement
+import org.openqa.selenium.WebDriver
+import org.openqa.selenium.By
+
+import com.kms.katalon.core.mobile.keyword.internal.MobileDriverFactory
+import com.kms.katalon.core.webui.driver.DriverFactory
+
+import com.kms.katalon.core.testobject.RequestObject
+import com.kms.katalon.core.testobject.ResponseObject
+import com.kms.katalon.core.testobject.ConditionType
+import com.kms.katalon.core.testobject.TestObjectProperty
+
+import com.kms.katalon.core.mobile.helper.MobileElementCommonHelper
+import com.kms.katalon.core.util.KeywordUtil
+
+import com.kms.katalon.core.webui.exception.WebElementNotFoundException
+
+import io.cucumber.java.en.And
+import io.cucumber.java.en.Given
+import io.cucumber.java.en.Then
+import io.cucumber.java.en.When
+
+
+
+class LoginSteps {
+
+private final String platform = GlobalVariable.G_platform
+
+@Given("I navigate to the login page")
+def i_navigate_to_the_login_page() {
+	// Implement navigation to the login page
+}
+
+@When("I login")
+def i_login() {
+	Map<String, String> user = DataHooks.getCatalogData()
+	String username = user['username']
+	String password = user['password']
+	
+	// Implement login action
+	LoginPage loginPage = PageFactory.loginPage(platform)
+	loginPage.login(username, password)
+}
+
+@Then("I should see the banner message")
+def i_should_see_the_banner_message() {
+	String expectedMessage = DataHooks.getLocalizedText("login.banner.message")
+	// Implement verification of the banner message
+}
+
+@Then("I should see the error alert")
+def i_should_see_the_error_alert() {
+	String expectedMessage = DataHooks.getLocalizedText("login.error.alert")
+	// Implement verification of the error message
+}
+
+ 
+}
