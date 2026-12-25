@@ -1,3 +1,5 @@
+package hooks
+
 import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
 import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
 import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
@@ -43,15 +45,15 @@ class DataHooks {
     static String getLocalizedText(String key) {
         String text = threadScenarioData.get()[key]
         if (text == null) {
-            throw new IllegalArgumentException("Missing localized key '${key}' for language '${GlobalVariable.language}'")
+            throw new IllegalArgumentException("Missing localized key '${key}' for language '${GlobalVariable.G_Language}'")
         }
         return text
     }
 
     @Before
-    def loadSeparateExcelSources(Scenario scenario) {
+    public void loadSeparateExcelSources(Scenario scenario) {
         Collection<String> tags = scenario.getSourceTagNames()
-        String activeLang = (GlobalVariable.language ?: 'en').toLowerCase()
+        String activeLang = (GlobalVariable.G_Language ?: 'en')
 
         // --- SOURCE 1: Catalog Entity Data (UserCatalog.xlsx) ---
         String catalogTag = tags.find { it.startsWith('@Catalog:') }
@@ -59,6 +61,9 @@ class DataHooks {
 
         if (catalogTag && userTypeTag) {
             String catalogPath = catalogTag.replace('@Catalog:', '').trim()
+			if (catalogPath.startsWith('Data-Files')) {
+				catalogPath = catalogPath.replace('Data-Files', 'Data Files')
+			}
             String requestedCategory = userTypeTag.replace('@UserType:', '').trim()
 
             TestData catalogSheet = findTestData(catalogPath)
@@ -88,6 +93,9 @@ class DataHooks {
         String scenarioDataTag = tags.find { it.startsWith('@ScenarioData:') }
         if (scenarioDataTag) {
             String scenarioPath = scenarioDataTag.replace('@ScenarioData:', '').trim()
+			if (scenarioPath.startsWith('Data-Files')) {
+				scenarioPath = scenarioPath.replace('Data-Files', 'Data Files')
+			}
             TestData langSheet = findTestData(scenarioPath)
 
             Map<String, String> localizedMap = [:]
@@ -102,7 +110,7 @@ class DataHooks {
     }
 
     @After
-    def cleanup() {
+    public void cleanup() {
         threadCatalogData.remove()
         threadScenarioData.remove()
     }

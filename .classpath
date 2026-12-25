@@ -334,6 +334,5 @@
 	<classpathentry kind="lib" path="/home/cesc/apps/katalon/Katalon_Studio_Copilot_Linux_64-11.8.0/plugins/org.testng_7.8.0.jar"/>
 	<classpathentry kind="lib" path="/home/cesc/apps/katalon/Katalon_Studio_Copilot_Linux_64-11.8.0/plugins/com.beust.jcommander_1.82.0.jar"/>
 	<classpathentry kind="con" path="GROOVY_SUPPORT"/>
-	<classpathentry kind="con" path="GROOVY_DSL_SUPPORT"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

@@ -18,20 +18,26 @@ import com.kms.katalon.core.testobject.TestObject
 import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+
+import common.PlatformResolver
 import contracts.LoginPage
 import internal.GlobalVariable
 
 public class IOSLoginPage implements LoginPage {
 	
-	final String platform = 'iOS'
-	TestObject txtUsername = PlatformResolver.objectFor(platform, 'Login', 'inputUsername')
-	TestObject txtPassword = PlatformResolver.objectFor(platform, 'Login', 'inputPassword')
-	TestObject btnLogin = PlatformResolver.objectFor(platform, 'Login', 'buttonLogin')
+	TestObject txtUsername = PlatformResolver.objectFor('Login', 'inputUsername')
+	TestObject txtPassword = PlatformResolver.objectFor('Login', 'inputPassword')
+	TestObject btnLogin = PlatformResolver.objectFor('Login', 'buttonLogin')
 
 	@Override
 	public void login(String username, String password) {
 		Mobile.setText(txtUsername, username, 0)
 		Mobile.setText(txtPassword, password, 0)
 		Mobile.tap(btnLogin, 0)
+	}
+	
+	@Override
+	public boolean isToastMsgDislayed(String expectedMessage) {
+		return false // Implement the logic to check for toast message on iOS if applicable
 	}
 }

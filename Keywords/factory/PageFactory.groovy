@@ -18,9 +18,13 @@ import com.kms.katalon.core.testobject.TestObject
 import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+
+import contracts.DashboardPage
 import contracts.LoginPage
 import internal.GlobalVariable
+import pages.android.AndroidDashboardPage
 import pages.android.AndroidLoginPage
+import pages.ios.IOSDashboardPage
 import pages.ios.IOSLoginPage
 
 public class PageFactory {
@@ -29,6 +33,14 @@ public class PageFactory {
 		switch(platform.toLowerCase()) {
 			case 'android': return new AndroidLoginPage()
 			case 'ios': return new IOSLoginPage()
+			default: throw new IllegalArgumentException("Unsupported platform: " + platform)
+		}
+	}
+	
+	static DashboardPage dashboardPage(String platform) {
+		switch(platform.toLowerCase()) {
+			case 'android': return new AndroidDashboardPage()
+			case 'ios': return new IOSDashboardPage()
 			default: throw new IllegalArgumentException("Unsupported platform: " + platform)
 		}
 	}

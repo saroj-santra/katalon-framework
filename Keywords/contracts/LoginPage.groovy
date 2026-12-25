@@ -23,5 +23,6 @@ import internal.GlobalVariable
 
 interface LoginPage {
 	void login(String username, String password)
+	boolean isToastMsgDislayed(String expectedMessage)
 
 }

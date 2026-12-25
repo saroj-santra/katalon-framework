@@ -17,7 +17,11 @@ import com.kms.katalon.core.testobject.ObjectRepository
 import com.kms.katalon.core.testobject.TestObject
 import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
 import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+
+import contracts.DashboardPage
 import contracts.LoginPage
+import factory.PageFactory
+import hooks.DataHooks
 import internal.GlobalVariable
 
 import org.openqa.selenium.WebElement
@@ -47,10 +51,12 @@ import io.cucumber.java.en.When
 class LoginSteps {
 
 private final String platform = GlobalVariable.G_platform
+LoginPage loginPage = PageFactory.loginPage(platform)
+DashboardPage dashboardPage = PageFactory.dashboardPage(platform)
 
 @Given("I navigate to the login page")
 def i_navigate_to_the_login_page() {
-	// Implement navigation to the login page
+	//App is already launched through AppLifecycleHooks
 }
 
 @When("I login")
@@ -58,22 +64,23 @@ def i_login() {
 	Map<String, String> user = DataHooks.getCatalogData()
 	String username = user['username']
 	String password = user['password']
-	
 	// Implement login action
-	LoginPage loginPage = PageFactory.loginPage(platform)
+	
 	loginPage.login(username, password)
 }
 
 @Then("I should see the banner message")
 def i_should_see_the_banner_message() {
-	String expectedMessage = DataHooks.getLocalizedText("login.banner.message")
-	// Implement verification of the banner message
+	String expectedMessage = DataHooks.getLocalizedText("dashboard.account.balance.message")	
+	String actualMessage = dashboardPage.getAccountBalanceMsg()
+	assert actualMessage.matches(expectedMessage)
+	
 }
 
 @Then("I should see the error alert")
 def i_should_see_the_error_alert() {
-	String expectedMessage = DataHooks.getLocalizedText("login.error.alert")
-	// Implement verification of the error message
+	String expectedMessage = DataHooks.getLocalizedText("login.error.message")
+	assert loginPage.isToastMsgDislayed(expectedMessage)
 }
 
  

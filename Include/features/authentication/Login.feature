@@ -22,13 +22,13 @@ Feature: Customer authentication for mobile application
   I want to be able to login to my account
   So that I can access my account information and perform banking transactions
 
-  @Catalog:Data-Files/UserCatalog @UserType:valid_user @ScenarioData:Data-Files/ScenarioMessages
+  @Catalog:Data-Files/CatalogData @UserType:valid_user @ScenarioData:Data-Files/ScenarioData
   Scenario: Successful login
     Given I navigate to the login page
     When I login
     Then I should see the banner message
-
-  @Catalog:Data-Files/UserCatalog @UserType:locked_user @ScenarioData:Data-Files/ScenarioMessages
+# 
+  @Catalog:Data-Files/CatalogData @UserType:invalid_user @ScenarioData:Data-Files/ScenarioData
   Scenario: Unauthorized login
     Given I navigate to the login page
     When I login

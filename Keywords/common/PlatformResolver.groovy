@@ -23,11 +23,13 @@ import internal.GlobalVariable
 
 public class PlatformResolver {
 	
-	static TestObject objectFor(String platform, String screen, String objectName) {
+	static TestObject objectFor(String screen, String objectName) {
+		String platform = GlobalVariable.G_platform
 		if(!platform in ['Android', 'iOS']) {
 			throw new IllegalArgumentException("Unsupported platform: ${platform}")
 		}
-		String path = "Object Repository/${platform}/${screen}/${objectName}"
+		String appName = GlobalVariable.G_AppName
+		String path = "Object Repository/${appName}/${platform}/${screen}/${objectName}"
 		TestObject object = findTestObject(path)
 		if(object == null) {
 			throw new IllegalArgumentException("TestObject not found at path: ${path}")

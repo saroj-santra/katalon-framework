@@ -4,5 +4,6 @@
    <name>Mexican Coffee Timer</name>
    <tag></tag>
    <comment></comment>
+   <recordOption>OTHER</recordOption>
    <testCaseGuid>25c8ebe6-c8e1-4d6b-aaa0-efe360b59af1</testCaseGuid>
 </TestCaseEntity>
