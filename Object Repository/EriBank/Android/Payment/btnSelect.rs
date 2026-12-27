@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Select</value>
+      <value>${label}</value>
       <webElementGuid>d73688bd-41e4-4df3-9069-31f7256eca57</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -299,7 +299,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.Button' and (@text = 'Select' or . = 'Select') and @resource-id = 'com.experitest.ExperiBank:id/countryButton']</value>
+         <value>//*[@class = 'android.widget.Button' and (@text = '${label}' or . = '${label}') and @resource-id = 'com.experitest.ExperiBank:id/countryButton']</value>
       </entry>
       <entry>
          <key>CLASS_NAME</key>
@@ -314,7 +314,7 @@
       </entry>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.Button&quot;).text(&quot;Select&quot;).resourceId(&quot;com.experitest.ExperiBank:id/countryButton&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.Button&quot;).text(&quot;${label}&quot;).resourceId(&quot;com.experitest.ExperiBank:id/countryButton&quot;)</value>
       </entry>
       <entry>
          <key>NAME</key>

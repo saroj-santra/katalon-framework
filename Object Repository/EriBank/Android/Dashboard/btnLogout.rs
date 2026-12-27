@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Logout</value>
+      <value>${label}</value>
       <webElementGuid>b32c7638-ca31-4201-8490-8a96fbf59c78</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -299,7 +299,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.Button' and (@text = 'Logout' or . = 'Logout') and @resource-id = 'com.experitest.ExperiBank:id/logoutButton']</value>
+         <value>//*[@class = 'android.widget.Button' and (@text = '${label}' or . = '${label}') and @resource-id = 'com.experitest.ExperiBank:id/logoutButton']</value>
       </entry>
       <entry>
          <key>CLASS_NAME</key>
@@ -314,7 +314,7 @@
       </entry>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.Button&quot;).text(&quot;Logout&quot;).resourceId(&quot;com.experitest.ExperiBank:id/logoutButton&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.Button&quot;).text(&quot;${label}&quot;).resourceId(&quot;com.experitest.ExperiBank:id/logoutButton&quot;)</value>
       </entry>
       <entry>
          <key>NAME</key>

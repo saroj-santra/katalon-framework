@@ -39,6 +39,11 @@ public class GlobalVariable {
      */
     public static Object G_AppName
      
+    /**
+     * <p></p>
+     */
+    public static Object G_UILabels
+     
 
     static {
         try {
@@ -51,6 +56,7 @@ public class GlobalVariable {
             G_platform = selectedVariables['G_platform']
             G_Language = selectedVariables['G_Language']
             G_AppName = selectedVariables['G_AppName']
+            G_UILabels = selectedVariables['G_UILabels']
             
         } catch (Exception e) {
             TestCaseMain.logGlobalVariableError(e)

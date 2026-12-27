@@ -28,7 +28,7 @@
       <matchCondition>contains</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Your balance is:</value>
+      <value>${label}</value>
       <webElementGuid>1848f823-5198-4693-bf97-e42da422f52b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -313,7 +313,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.TextView' and (contains(@text, 'Your balance is:') or contains(., 'Your balance is:'))]</value>
+         <value>//*[@class = 'android.widget.TextView' and (contains(@text, '${label}') or contains(., '${label}'))]</value>
       </entry>
       <entry>
          <key>CLASS_NAME</key>

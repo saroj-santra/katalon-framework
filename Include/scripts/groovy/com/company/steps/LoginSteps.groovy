@@ -4,6 +4,7 @@ import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
 import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 
+import com.company.hooks.DataHooks
 import com.kms.katalon.core.annotation.Keyword
 import com.kms.katalon.core.checkpoint.Checkpoint
 import com.kms.katalon.core.checkpoint.CheckpointFactory
@@ -21,7 +22,6 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import contracts.DashboardPage
 import contracts.LoginPage
 import factory.PageFactory
-import hooks.DataHooks
 import internal.GlobalVariable
 
 import org.openqa.selenium.WebElement

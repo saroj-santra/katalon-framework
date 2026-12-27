@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Amount (0$)</value>
+      <value>${label}</value>
       <webElementGuid>cc042545-0041-4cf4-a952-11166af2b2d5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -283,7 +283,7 @@
    <locatorCollection>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.TextView&quot;).text(&quot;Amount (0$)&quot;).resourceId(&quot;com.experitest.ExperiBank:id/amountLabel&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.TextView&quot;).text(&quot;${label}&quot;).resourceId(&quot;com.experitest.ExperiBank:id/amountLabel&quot;)</value>
       </entry>
       <entry>
          <key>IOS_CLASS_CHAIN</key>
@@ -310,7 +310,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.TextView' and (@text = 'Amount (0$)' or . = 'Amount (0$)') and @resource-id = 'com.experitest.ExperiBank:id/amountLabel']</value>
+         <value>//*[@class = 'android.widget.TextView' and (@text = '${label}' or . = '${label}') and @resource-id = 'com.experitest.ExperiBank:id/amountLabel']</value>
       </entry>
       <entry>
          <key>IMAGE</key>

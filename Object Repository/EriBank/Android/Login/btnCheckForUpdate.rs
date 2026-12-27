@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Check for update</value>
+      <value>${label}</value>
       <webElementGuid>83e24b88-009e-4cb4-be34-035e1d1c5c12</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -283,7 +283,7 @@
    <locatorCollection>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.Button&quot;).text(&quot;Check for update&quot;).resourceId(&quot;android:id/button3&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.Button&quot;).text(&quot;${label}&quot;).resourceId(&quot;android:id/button3&quot;)</value>
       </entry>
       <entry>
          <key>XPATH</key>
@@ -295,7 +295,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.Button' and (@text = 'Check for update' or . = 'Check for update') and @resource-id = 'android:id/button3']</value>
+         <value>//*[@class = 'android.widget.Button' and (@text = '${label}' or . = '${label}') and @resource-id = 'android:id/button3']</value>
       </entry>
       <entry>
          <key>CLASS_NAME</key>

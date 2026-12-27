@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Username</value>
+      <value>${label}</value>
       <webElementGuid>102190b5-3663-4405-bc58-1d43c3ed045f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -236,7 +236,7 @@
       <matchCondition>equals</matchCondition>
       <name>hint</name>
       <type>Main</type>
-      <value>Username</value>
+      <value>${label}</value>
       <webElementGuid>4e8c6540-6f0d-4add-adcf-ac89a7518787</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -319,7 +319,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.EditText' and (@text = 'Username' or . = 'Username') and @resource-id = 'com.experitest.ExperiBank:id/usernameTextField']</value>
+         <value>//*[@class = 'android.widget.EditText' and (@text = '${label}' or . = '${label}') and @resource-id = 'com.experitest.ExperiBank:id/usernameTextField']</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -330,7 +330,7 @@
       </entry>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.EditText&quot;).text(&quot;Username&quot;).resourceId(&quot;com.experitest.ExperiBank:id/usernameTextField&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.EditText&quot;).text(&quot;${label}&quot;).resourceId(&quot;com.experitest.ExperiBank:id/usernameTextField&quot;)</value>
       </entry>
       <entry>
          <key>NAME</key>

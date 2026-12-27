@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Are you sure you want to send payment?</value>
+      <value>${label}</value>
       <webElementGuid>6728c578-2c92-4061-840b-962406788ebf</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -299,7 +299,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.TextView' and (@text = 'Are you sure you want to send payment?' or . = 'Are you sure you want to send payment?') and @resource-id = 'android:id/message']</value>
+         <value>//*[@class = 'android.widget.TextView' and (@text = '${label}' or . = '${label}') and @resource-id = 'android:id/message']</value>
       </entry>
       <entry>
          <key>CLASS_NAME</key>
@@ -311,7 +311,7 @@
       </entry>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.TextView&quot;).text(&quot;Are you sure you want to send payment?&quot;).resourceId(&quot;android:id/message&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.TextView&quot;).text(&quot;${label}&quot;).resourceId(&quot;android:id/message&quot;)</value>
       </entry>
       <entry>
          <key>NAME</key>

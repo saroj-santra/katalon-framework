@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>EriBank Test</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>saroj santra</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>saroj santra</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>93e4b916-1da1-4810-a88d-ef9603a6e82e</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>93e4b916-1da1-4810-a88d-ef9603a6e82e</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c58545dc-b3d7-40cb-9f75-2320e7febe7f</testCaseGuid>
+</TestCaseEntity>

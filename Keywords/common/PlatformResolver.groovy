@@ -25,12 +25,15 @@ public class PlatformResolver {
 	
 	static TestObject objectFor(String screen, String objectName) {
 		String platform = GlobalVariable.G_platform
-		if(!platform in ['Android', 'iOS']) {
+		String language = GlobalVariable.G_Language
+		if(!platform.toLowerCase() in ['android', 'ios']) {
 			throw new IllegalArgumentException("Unsupported platform: ${platform}")
 		}
 		String appName = GlobalVariable.G_AppName
 		String path = "Object Repository/${appName}/${platform}/${screen}/${objectName}"
-		TestObject object = findTestObject(path)
+		String key = "${platform}/${screen}/${objectName}"
+		String label = ObjectLabelHelper.getLabel(key)
+		TestObject object = findTestObject(path, [('label') : label])
 		if(object == null) {
 			throw new IllegalArgumentException("TestObject not found at path: ${path}")
 		}

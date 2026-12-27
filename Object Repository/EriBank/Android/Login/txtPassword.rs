@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Password</value>
+      <value>${label}</value>
       <webElementGuid>ddf6bb1f-395d-45c3-9f52-4c70259bed12</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -236,7 +236,7 @@
       <matchCondition>equals</matchCondition>
       <name>hint</name>
       <type>Main</type>
-      <value>Password</value>
+      <value>${label}</value>
       <webElementGuid>1a343f56-d83d-4f88-952c-edea45caf4ad</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -315,7 +315,7 @@
    <locatorCollection>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.EditText&quot;).text(&quot;Password&quot;).resourceId(&quot;com.experitest.ExperiBank:id/passwordTextField&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.EditText&quot;).text(&quot;${label}&quot;).resourceId(&quot;com.experitest.ExperiBank:id/passwordTextField&quot;)</value>
       </entry>
       <entry>
          <key>IOS_CLASS_CHAIN</key>
@@ -338,7 +338,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.EditText' and (@text = 'Password' or . = 'Password') and @resource-id = 'com.experitest.ExperiBank:id/passwordTextField']</value>
+         <value>//*[@class = 'android.widget.EditText' and (@text = '${label}' or . = '${label}') and @resource-id = 'com.experitest.ExperiBank:id/passwordTextField']</value>
       </entry>
       <entry>
          <key>CLASS_NAME</key>

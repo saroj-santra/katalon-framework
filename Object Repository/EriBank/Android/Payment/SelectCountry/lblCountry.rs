@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>India</value>
+      <value>${label}</value>
       <webElementGuid>75f20cf8-3da6-4371-a39f-5355c1b3324b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -307,7 +307,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.TextView' and (@text = 'India' or . = 'India') and @resource-id = 'android:id/text1']</value>
+         <value>//*[@class = 'android.widget.TextView' and (@text = '${label}' or . = '${label}') and @resource-id = 'android:id/text1']</value>
       </entry>
       <entry>
          <key>CLASS_NAME</key>
@@ -322,7 +322,7 @@
       </entry>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.TextView&quot;).text(&quot;India&quot;).resourceId(&quot;android:id/text1&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.TextView&quot;).text(&quot;${label}&quot;).resourceId(&quot;android:id/text1&quot;)</value>
       </entry>
       <entry>
          <key>NAME</key>

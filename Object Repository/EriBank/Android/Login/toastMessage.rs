@@ -28,7 +28,7 @@
       <matchCondition>equals</matchCondition>
       <name>text</name>
       <type>Main</type>
-      <value>Invalid username or password!</value>
+      <value>${label}</value>
       <webElementGuid>19374e1a-013e-45f0-bdea-1f6723e7fca5</webElementGuid>
    </webElementProperties>
    <webElementProperties>
@@ -59,7 +59,7 @@
    <locatorCollection>
       <entry>
          <key>ANDROID_UI_AUTOMATOR</key>
-         <value>new UiSelector().className(&quot;android.widget.Toast&quot;).text(&quot;Invalid username or password!&quot;)</value>
+         <value>new UiSelector().className(&quot;android.widget.Toast&quot;).text(&quot;${label}&quot;)</value>
       </entry>
       <entry>
          <key>XPATH</key>
@@ -79,7 +79,7 @@
       </entry>
       <entry>
          <key>ATTRIBUTES</key>
-         <value>//*[@class = 'android.widget.Toast' and (@text = 'Invalid username or password!' or . = 'Invalid username or password!')]</value>
+         <value>//*[@class = 'android.widget.Toast' and (@text = '${label}' or . = '${label}')]</value>
       </entry>
       <entry>
          <key>CLASS_NAME</key>
